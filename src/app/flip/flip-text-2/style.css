@@ -1,0 +1,134 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap");
+
+.flip-container {
+    display: flex;
+    height: 100%;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    font-family: "Poppins", sans-serif;
+}
+
+.letter {
+    text-align: center;
+    color: black;
+    font-size: 10vmax;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* padding: 2px 6px; */
+}
+
+.G,
+.o {
+    background-color: #d6611d;
+}
+.l,
+.w {
+    background-color: #0c0c0c;
+    color: aliceblue;
+}
+
+.G {
+    flex: 4;
+}
+.l {
+    flex: 3;
+}
+.o {
+    flex: 2;
+}
+.w {
+    flex: 2;
+}
+
+.flip-container.first,
+.flip-container.second {
+    width: 60%;
+}
+
+.flip-container.second {
+    margin-inline-start: auto;
+}
+
+.flip-container.second .letter {
+    color: white;
+    background-color: transparent;
+    flex: 0;
+}
+
+.flip-container.second .G {
+    flex: 1;
+}
+.flip-container.second .l {
+    flex: 2;
+}
+.flip-container.second .o {
+    flex: 3;
+}
+.flip-container.second .w {
+    flex: 4;
+}
+
+.flip-container.second .G,
+.flip-container.second .o {
+    background-color: #0c0c0c;
+    color: aliceblue;
+}
+.flip-container.second .l,
+.flip-container.second .w {
+    background-color: #d6611d;
+}
+
+.flip-container.third {
+    align-content: stretch;
+    align-items: stretch;
+    width: 50%;
+    margin-inline: auto;
+}
+
+.flip-container.third .letter {
+    flex: 1;
+}
+
+.flip-container.fourth {
+    align-content: stretch;
+    align-items: stretch;
+    flex-wrap: wrap;
+}
+
+.flip-container.fourth .letter {
+    flex-basis: 50%;
+}
+
+.flip-container.fourth .G,
+.flip-container.fourth .w {
+    background-color: #d6611d;
+}
+.flip-container.fourth .l,
+.flip-container.fourth .o {
+    background-color: #0c0c0c;
+    color: aliceblue;
+}
+
+.flip-container.fifth .G,
+.flip-container.fifth .l,
+.flip-container.fifth .o,
+.flip-container.fifth .w,
+.flip-container.sixth .G,
+.flip-container.sixth .l,
+.flip-container.sixth .o,
+.flip-container.sixth .w {
+    flex: 0;
+}
+
+.flip-container.fifth .letter {
+    padding: 0px 16px;
+}
+
+.flip-container.sixth .letter {
+    padding: 0px;
+    background-color: #0c0c0c;
+    color: aliceblue;
+}
